@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th ="http://www.thymeleaf.org/=">
+<head>
+    <meta charset="UTF-8">
+    <title>User Details</title>
+</head>
+<body>
+<h2>User Details</h2>
+<p><strong>ID:</strong></p> <span th:text="@{users.id}"></span></p>
+<p><strong>Full name:</strong></p> <span th:text="@{users.firstName + ' ' + user.lastName}"></span></p>
+<p><strong>Email:</strong></p> <span th:text="@{users.email}"></span></p>
+
+
+<a th:href="@{/users}">Back to list</a>
+</body>
+</html>
